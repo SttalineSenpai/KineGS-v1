@@ -1,0 +1,4 @@
+include LICENSE.md LICENSE-*.txt LICENSE-*.md README.md rasterize_points.h
+recursive-include cuda_rasterizer *.cu *.h
+recursive-include kinegs_cuda *.cu *.cuh *.cpp
+recursive-include third_party/glm *.hpp *.inl *.h copying.txt

@@ -1,0 +1,9 @@
+# Install the CUDA-enabled Torch and torchvision wheels first, as shown in README.md.
+numpy>=1.24,<2
+Pillow>=10
+plyfile>=1.0,<2
+lpips==0.1.4
+tqdm>=4.64
+ninja>=1.11
+setuptools>=68,<81
+wheel

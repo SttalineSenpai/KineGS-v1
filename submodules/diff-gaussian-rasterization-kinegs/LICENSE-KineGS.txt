@@ -1,0 +1,40 @@
+KineGS Non-Commercial Research and Evaluation License
+Version 1.0
+
+Copyright (c) 2026 KineGS contributors
+
+Scope
+
+This license applies to the KineGS contributions in this distribution.
+For the KineGS v1 source release, see LICENSES.md, THIRD_PARTY_NOTICES.md,
+and the license texts in licenses/. For the standalone rasterizer source
+package, see its README.md and the accompanying license texts. Third-party
+material, including inherited portions of mixed files, remains available
+under its applicable upstream terms.
+
+Grant
+
+The KineGS copyright holders grant you a non-exclusive, worldwide,
+royalty-free license to use, reproduce, modify, and redistribute the
+KineGS contributions and modifications to them, in source or object form,
+solely for non-commercial research or evaluation.
+
+Conditions
+
+When you redistribute material covered by this license, retain this
+license and the applicable copyright and attribution notices. Identify
+any changes you make and include the applicable third-party license texts
+and notices with any third-party material you redistribute. Recipients
+may use, modify, and redistribute the KineGS contributions under this
+license. Commercial use or commercial redistribution of the KineGS
+contributions requires prior written permission from the applicable
+copyright holders.
+
+Disclaimer
+
+THE MATERIAL COVERED BY THIS LICENSE IS PROVIDED "AS IS", WITHOUT WARRANTY
+OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE COPYRIGHT HOLDERS OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES,
+OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
+MATERIAL OR ITS USE.
